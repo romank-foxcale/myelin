@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+uv.lock
+
+# learner data must never land in this public repo
+*.db
+*.sqlite
+library/
+
+# local tooling
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
